@@ -9,7 +9,7 @@ Android 7.0 o posterior, dispositivos ARM y ARM64. La reproducción del sonido d
 ## Instalar y actualizar
 
 1. Abre `Sono.apk` y confirma la instalación en Android.
-2. En Inicio, toca el icono de las flechas circulares para buscar actualizaciones. Sono también las consulta al abrir la aplicación, una vez al día.
+2. Al abrir Sono o volver a la app se comprueban las actualizaciones automáticamente. Si hay una disponible, aparece un aviso al terminar de editar.
 3. Toca **Actualizar ahora**. Si Android lo solicita, autoriza a Sono a instalar la actualización y confirma en el instalador. Conserva la app instalada para mantener los paquetes.
 
 Cada versión incluye `version.json` con el tamaño, SHA-256 y las novedades. Antes de abrir el instalador, Sono comprueba el archivo, la versión, el identificador de aplicación y el certificado de firma.
